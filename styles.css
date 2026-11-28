@@ -344,20 +344,15 @@ img {
 }
 
 .brand-logo-wrap {
-  width: 96px;
-  height: 32px;
-  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
 .brand-logo-img {
-  width: 100%;
-  height: auto;
-  transform: scale(1.22);
-  mix-blend-mode: screen;
-  filter: contrast(1.1);
+  height: 28px;
+  width: auto;
+  display: block;
 }
 
 .brand-text-sub {
@@ -1188,20 +1183,16 @@ textarea:focus {
 }
 
 .footer-logo-wrap {
-  width: 170px;
-  height: 62px;
-  margin: 0 auto 0.5rem;
-  overflow: hidden;
+  margin: 0 auto 0.75rem;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .footer-logo-img {
-  width: 100%;
-  height: auto;
-  transform: scale(1.25);
-  mix-blend-mode: screen;
+  height: 54px;
+  width: auto;
+  display: block;
 }
 
 .footer-wordmark {
