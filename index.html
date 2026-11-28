@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>noflitermedia® — Raw Signal. Gen-Z Creative Agency.</title>
+  <meta name="description" content="noflitermedia is a Gen-Z creative & digital studio crafting viral campaigns, 3D motion, and culture-defining web experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Film grain & grid atmosphere -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- Custom Kinetic Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand-logo" data-cursor="HOME">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.png" alt="नॉफ़िल्टर — noflitermedia logo" class="brand-logo-img" />
+        </span>
+        <span class="brand-text-sub mono-xs">MEDIA<span class="accent-lime">®</span></span>
+      </a>
+
+      <div class="nav-status">
+        <span class="status-pulse"></span>
+        <span class="mono-xs">BOOKING Q1 '27 // RAW SIGNAL</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work" class="nav-link" data-cursor="WORK">Work</a>
+        <a href="#services" class="nav-link" data-cursor="STACK">Services</a>
+        <a href="#about" class="nav-link" data-cursor="VIBE">Studio</a>
+        <a href="#receipts" class="nav-link" data-cursor="PROOF">Receipts</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="vibe-toggle" id="vibeToggle" type="button" title="Toggle Acid Mode" data-cursor="SWITCH">
+          <span class="vibe-icon">⚡</span>
+          <span class="mono-xs">ACID: ON</span>
+        </button>
+        <a href="#contact" class="btn-primary btn-sm" data-cursor="LET'S GO">
+          <span>Drop a Brief</span>
+          <span class="arrow">↗</span>
+        </a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <a href="#work" class="mobile-link">01 / Selected Work</a>
+      <a href="#services" class="mobile-link">02 / Capabilities</a>
+      <a href="#about" class="mobile-link">03 / Studio Vibe</a>
+      <a href="#receipts" class="mobile-link">04 / Client Receipts</a>
+      <a href="#contact" class="btn-primary mobile-cta">Slide Into Our Briefs ↗</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta">
+          <span class="pill pill-outline">
+            <span class="dot-pink"></span> EST. 2024 // GEN-Z CREATIVE LAB
+          </span>
+          <span class="pill pill-mono">[ 0% CORPORATE FLUFF ]</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line">WE MAKE BRANDS</span>
+          <span class="line">
+            <em class="serif-italic accent-lime">impossible</em>
+            <span class="sticker-badge" data-cursor="NO CAP">NO CAP</span>
+            <span>TO</span>
+          </span>
+          <span class="line">SCROLL PAST<span class="accent-pink">.</span></span>
+        </h1>
+
+        <div class="hero-bottom">
+          <div class="hero-copy-col">
+            <p class="hero-desc">
+              <strong>noflitermedia</strong> is an internet-native creative &amp; digital agency. We engineer viral campaigns, 3D liquid-chrome identities, and interactive web drops that actually move culture.
+            </p>
+            <div class="hero-ctas">
+              <a href="#work" class="btn-primary" data-cursor="EXPLORE">
+                <span>See The Drops</span>
+                <span class="arrow">↓</span>
+              </a>
+              <a href="#contact" class="btn-ghost" data-cursor="DM US">
+                <span>Book a Vibe Check</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-stats-grid">
+            <div class="stat-card" data-cursor="VIEWS">
+              <span class="mono-xs muted">ORGANIC REACH</span>
+              <strong class="stat-num">420M<span class="accent-lime">+</span></strong>
+              <span class="stat-sub">Across TikTok, Reels &amp; YT</span>
+            </div>
+            <div class="stat-card" data-cursor="DROPS">
+              <span class="mono-xs muted">CULTURE DROPS</span>
+              <strong class="stat-num">38<span class="accent-pink">+</span></strong>
+              <span class="stat-sub">Sold-out brand &amp; web launches</span>
+            </div>
+            <div class="stat-card stat-card-wide" data-cursor="SPEED">
+              <div class="stat-wide-top">
+                <span class="mono-xs muted">AVG. TURNAROUND</span>
+                <span class="pill pill-lime">FAST AF</span>
+              </div>
+              <strong class="stat-num">14 DAYS</strong>
+              <span class="stat-sub">From raw moodboard to live internet moment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <section class="marquee-section" aria-label="Agency capabilities ticker">
+      <div class="marquee-strip marquee-lime">
+        <div class="marquee-track">
+          <span>NO FILTER</span><span class="sep">✶</span>
+          <span>VIRAL CAMPAIGNS</span><span class="sep">✶</span>
+          <span>3D MOTION &amp; CGI</span><span class="sep">✶</span>
+          <span>GEN-Z BRANDING</span><span class="sep">✶</span>
+          <span>INTERACTIVE WEB DROPS</span><span class="sep">✶</span>
+          <span>CREATOR SEEDING</span><span class="sep">✶</span>
+          <span>NO FILTER</span><span class="sep">✶</span>
+          <span>VIRAL CAMPAIGNS</span><span class="sep">✶</span>
+          <span>3D MOTION &amp; CGI</span><span class="sep">✶</span>
+          <span>GEN-Z BRANDING</span><span class="sep">✶</span>
+          <span>INTERACTIVE WEB DROPS</span><span class="sep">✶</span>
+          <span>CREATOR SEEDING</span><span class="sep">✶</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK / CASE STUDIES -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-xs accent-lime">[ 01 // SELECTED DROPS ]</span>
+            <h2 class="section-title">WORK THAT <em class="serif-italic">broke</em> THE FEED.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" type="button">ALL (04)</button>
+            <button class="filter-btn" data-filter="campaign" type="button">CAMPAIGNS</button>
+            <button class="filter-btn" data-filter="3d" type="button">3D &amp; MOTION</button>
+            <button class="filter-btn" data-filter="web" type="button">DIGITAL / WEB</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+          <!-- Project 1 -->
+          <article class="work-card work-card-tall" data-category="campaign" data-project="kuro" data-cursor="VIEW CASE">
+            <div class="work-media">
+              <img src="assets/work-streetwear.jpg" alt="KURO LABS FW26 Streetwear Campaign" loading="lazy" />
+              <div class="work-overlay-tags">
+                <span class="pill pill-dark">CAMPAIGN</span>
+                <span class="pill pill-lime">24M VIEWS</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-meta-row">
+                <span class="mono-xs muted">KURO LABS // 2026</span>
+                <span class="work-arrow">↗</span>
+              </div>
+              <h3 class="work-title">Acid Concrete: FW26 Drop</h3>
+              <p class="work-summary">Flash-lit guerrilla lookbook, TikTok creator takeover &amp; sold-out 4-minute sneaker drop.</p>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="work-card" data-category="3d" data-project="volt" data-cursor="VIEW CASE">
+            <div class="work-media">
+              <img src="assets/work-festival.jpg" alt="VOLT.FM 3D Liquid Chrome Festival Identity" loading="lazy" />
+              <div class="work-overlay-tags">
+                <span class="pill pill-dark">3D &amp; MOTION</span>
+                <span class="pill pill-pink">SOLD OUT</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-meta-row">
+                <span class="mono-xs muted">VOLT.FM // 2026</span>
+                <span class="work-arrow">↗</span>
+              </div>
+              <h3 class="work-title">Liquid Chrome Stage &amp; Identity</h3>
+              <p class="work-summary">Iridescent 3D visual system, stage visuals &amp; AR filter pack for 60,000+ festivalgoers.</p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="work-card" data-category="web" data-project="stash" data-cursor="VIEW CASE">
+            <div class="work-media">
+              <img src="assets/work-fintech.jpg" alt="STASH App Product & Web Launch" loading="lazy" />
+              <div class="work-overlay-tags">
+                <span class="pill pill-dark">DIGITAL / WEB</span>
+                <span class="pill pill-violet">180K WAITLIST</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-meta-row">
+                <span class="mono-xs muted">STASH PAY // 2026</span>
+                <span class="work-arrow">↗</span>
+              </div>
+              <h3 class="work-title">Creator Banking Reimagined</h3>
+              <p class="work-summary">Interactive 3D product launch site &amp; meme-first launch film for Gen-Z creator fintech.</p>
+            </div>
+          </article>
+
+          <!-- Project 4 (Interactive Generative Canvas Card) -->
+          <article class="work-card work-card-wide" data-category="web" data-project="syntx" data-cursor="PLAY / VIEW">
+            <div class="work-media work-media-canvas">
+              <canvas id="syntxCanvas" class="syntx-canvas"></canvas>
+              <div class="syntx-center-badge">
+                <span class="mono-xs">INTERACTIVE AUDIO-REACTIVE WEB</span>
+                <strong>SYNTX // 004</strong>
+              </div>
+              <div class="work-overlay-tags">
+                <span class="pill pill-dark">WEBGL + SOUND</span>
+                <span class="pill pill-cyan">AWWWARDS SOTD</span>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-meta-row">
+                <span class="mono-xs muted">SYNTX AUDIO // 2026</span>
+                <span class="work-arrow">↗</span>
+              </div>
+              <h3 class="work-title">Spatial Sound Browser Experience</h3>
+              <p class="work-summary">Real-time reactive WebGL microsite where fans remix stems directly in the browser to unlock merch.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / CAPABILITIES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-xs accent-pink">[ 02 // CAPABILITIES ]</span>
+            <h2 class="section-title">WHAT WE <em class="serif-italic">actually</em> DO.</h2>
+          </div>
+          <p class="section-sub">No 90-slide strategy PDFs. Just high-velocity creative built for the algorithm and the real world.</p>
+        </div>
+
+        <div class="services-list" id="servicesList">
+          <div class="service-item active" data-cursor="EXPAND">
+            <button class="service-trigger" type="button" aria-expanded="true">
+              <span class="service-num mono-xs">01</span>
+              <span class="service-name">Viral Social &amp; Creator Campaigns</span>
+              <span class="service-tags-inline">
+                <span class="pill pill-outline">TikTok / Reels</span>
+                <span class="pill pill-outline">Seeding</span>
+              </span>
+              <span class="service-plus">+</span>
+            </button>
+            <div class="service-body">
+              <p>We engineer native, lo-fi and high-production video formats that don't look like ads. From creator casting and seeding blitzes to real-time trend hijacking.</p>
+              <div class="deliverables">
+                <span>Campaign Direction</span><span>Creator Casting</span><span>Short-Form Editing</span><span>Guerrilla Stunts</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-item" data-cursor="EXPAND">
+            <button class="service-trigger" type="button" aria-expanded="false">
+              <span class="service-num mono-xs">02</span>
+              <span class="service-name">Brand Identity &amp; Acid Visual Systems</span>
+              <span class="service-tags-inline">
+                <span class="pill pill-outline">Typography</span>
+                <span class="pill pill-outline">Packaging</span>
+              </span>
+              <span class="service-plus">+</span>
+            </button>
+            <div class="service-body">
+              <p>Identities with teeth. Custom display typography, Y2K chrome &amp; brutalist design systems, merch capsules, and packaging people actually post on their story.</p>
+              <div class="deliverables">
+                <span>Visual Identity</span><span>Custom Type</span><span>Merch &amp; Packaging</span><span>Art Direction</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-item" data-cursor="EXPAND">
+            <button class="service-trigger" type="button" aria-expanded="false">
+              <span class="service-num mono-xs">03</span>
+              <span class="service-name">Interactive Web &amp; Digital Drops</span>
+              <span class="service-tags-inline">
+                <span class="pill pill-outline">WebGL</span>
+                <span class="pill pill-outline">E-Comm</span>
+              </span>
+              <span class="service-plus">+</span>
+            </button>
+            <div class="service-body">
+              <p>Websites that feel like video games, not brochures. High-converting Shopify drops, micro-experiences, and kinetic portfolios built for 60fps mobile scrolling.</p>
+              <div class="deliverables">
+                <span>UI/UX Design</span><span>Creative Dev</span><span>3D WebGL</span><span>Drop Architecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-item" data-cursor="EXPAND">
+            <button class="service-trigger" type="button" aria-expanded="false">
+              <span class="service-num mono-xs">04</span>
+              <span class="service-name">3D Motion, CGI &amp; Sound Design</span>
+              <span class="service-tags-inline">
+                <span class="pill pill-outline">Blender / C4D</span>
+                <span class="pill pill-outline">FOH</span>
+              </span>
+              <span class="service-plus">+</span>
+            </button>
+            <div class="service-body">
+              <p>Fake Out-Of-Home (FOH) CGI stunts, liquid-chrome product renders, kinetic title sequences, and bespoke hyperpop/electronic sound design.</p>
+              <div class="deliverables">
+                <span>FOH CGI Stunts</span><span>Product 3D</span><span>Title Sequences</span><span>Sonic Branding</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / STUDIO CULTURE -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-photo-wrap" data-cursor="THE CREW">
+            <img src="assets/about-studio.jpg" alt="noflitermedia creative crew in studio loft" class="about-photo" loading="lazy" />
+            <div class="photo-stamp">
+              <span class="mono-xs">MUMBAI ↔ LONDON ↔ INTERNET</span>
+              <span class="mono-xs accent-lime">35MM // RAW</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="mono-xs accent-lime">[ 03 // THE ANTI-AGENCY ]</span>
+            <h2 class="section-title">BORN IN THE <em class="serif-italic">groupchat</em>. BUILT FOR CULTURE.</h2>
+            <p class="about-lead">
+              Traditional agencies take 6 months to approve a beige moodboard. <strong>noflitermedia</strong> is a tight-knit collective of Gen-Z directors, 3D nerds, meme strategists, and creative coders who live online.
+            </p>
+
+            <div class="ethos-columns">
+              <div class="ethos-box ethos-do">
+                <span class="mono-xs accent-lime">✓ WHAT WE DO</span>
+                <ul>
+                  <li>Ship culture-first work in weeks</li>
+                  <li>Mix high-fashion craft with internet humor</li>
+                  <li>Obsess over typography, motion &amp; pacing</li>
+                </ul>
+              </div>
+              <div class="ethos-box ethos-dont">
+                <span class="mono-xs accent-pink">✕ WHAT WE DON'T</span>
+                <ul>
+                  <li>Cringe "how do you do fellow kids" copy</li>
+                  <li>Generic stock templates or safe beige</li>
+                  <li>Endless status meetings with zero output</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT RECEIPTS -->
+    <section class="section receipts-section" id="receipts">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-xs accent-cyan">[ 04 // RECEIPTS ]</span>
+            <h2 class="section-title">DON'T TAKE OUR <em class="serif-italic">word</em> FOR IT.</h2>
+          </div>
+        </div>
+
+        <div class="receipts-grid">
+          <blockquote class="receipt-card" data-cursor="REAL">
+            <div class="receipt-top">
+              <span class="mono-xs accent-lime">@KAI_KURO</span>
+              <span class="pill pill-outline">FOUNDER, KURO LABS</span>
+            </div>
+            <p>"noflitermedia turned our sneaker drop into a literal internet event. We sold out 4,000 pairs before our own team could even refresh the page."</p>
+            <div class="receipt-foot mono-xs muted">VERIFIED // +340% ROAS</div>
+          </blockquote>
+
+          <blockquote class="receipt-card" data-cursor="REAL">
+            <div class="receipt-top">
+              <span class="mono-xs accent-pink">@MAYA_VOLT</span>
+              <span class="pill pill-outline">HEAD OF BRAND, VOLT.FM</span>
+            </div>
+            <p>"Finally an agency that doesn't need a 3-hour briefing to understand what looks cool right now. Their 3D stage pack was insane."</p>
+            <div class="receipt-foot mono-xs muted">VERIFIED // 60K+ ATTENDEES</div>
+          </blockquote>
+
+          <blockquote class="receipt-card" data-cursor="REAL">
+            <div class="receipt-top">
+              <span class="mono-xs accent-violet">@DEV_STASH</span>
+              <span class="pill pill-outline">CO-FOUNDER, STASH PAY</span>
+            </div>
+            <p>"180k waitlist signups in 10 days. The launch site felt so good people were screen-recording it just to post on X."</p>
+            <div class="receipt-foot mono-xs muted">VERIFIED // 180K SIGNUPS</div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / BRIEF BUILDER -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-left">
+            <span class="mono-xs accent-lime">[ 05 // SLIDE INTO OUR BRIEFS ]</span>
+            <h2 class="contact-title">GOT A <em class="serif-italic">wild</em> IDEA? LET'S BREAK SOMETHING.</h2>
+            <p class="contact-desc">Pick your vibe, drop your handle or email, and we'll hit you back within 24 hours with zero corporate jargon.</p>
+            <div class="contact-direct">
+              <a href="mailto:hello@noflitermedia.studio" class="direct-link" data-cursor="COPY">hello@noflitermedia.studio ↗</a>
+              <span class="mono-xs muted">OR DM @NOFLITERMEDIA</span>
+            </div>
+          </div>
+
+          <form class="brief-form" id="briefForm">
+            <div class="form-group">
+              <label class="mono-xs">01 / WHAT ARE WE MAKING?</label>
+              <div class="chip-group" id="scopeChips">
+                <button type="button" class="chip active" data-val="Viral Campaign">Viral Campaign</button>
+                <button type="button" class="chip" data-val="Brand Identity">Brand Identity</button>
+                <button type="button" class="chip" data-val="Web Drop">Web Drop</button>
+                <button type="button" class="chip" data-val="3D / CGI">3D / CGI</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="mono-xs">02 / BUDGET VIBE</label>
+              <div class="chip-group" id="budgetChips">
+                <button type="button" class="chip" data-val="$10k - $25k">$10k–$25k</button>
+                <button type="button" class="chip active" data-val="$25k - $50k">$25k–$50k</button>
+                <button type="button" class="chip" data-val="$50k+">$50k+</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="userName" class="mono-xs">03 / YOUR NAME</label>
+                <input type="text" id="userName" placeholder="Alex / Brand Lead" required />
+              </div>
+              <div class="form-group">
+                <label for="userEmail" class="mono-xs">04 / EMAIL OR @HANDLE</label>
+                <input type="text" id="userEmail" placeholder="alex@brand.co" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="userNote" class="mono-xs">05 / THE TL;DR</label>
+              <textarea id="userNote" rows="3" placeholder="Tell us what you're launching and when..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full" data-cursor="SEND IT">
+              <span>Send The Brief</span>
+              <span class="arrow">↗</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <span class="mono-xs muted">STATUS</span>
+          <p class="mono-xs"><span class="status-pulse"></span> TAKING Q1/Q2 2027 PROJECTS</p>
+        </div>
+        <div class="footer-col">
+          <span class="mono-xs muted">LOCAL TIME</span>
+          <p class="mono-xs" id="liveClock">--:--:-- IST</p>
+        </div>
+        <div class="footer-col footer-socials">
+          <a href="#top" data-cursor="IG">INSTAGRAM ↗</a>
+          <a href="#top" data-cursor="TT">TIKTOK ↗</a>
+          <a href="#top" data-cursor="X">X / TWITTER ↗</a>
+          <a href="#top" data-cursor="BE">BEHANCE ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-logo-wrap">
+        <img src="assets/logo.png" alt="नॉफ़िल्टर" class="footer-logo-img" />
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">NOFLITERMEDIA</div>
+
+      <div class="footer-bottom mono-xs muted">
+        <span>© 2026 NOFLITERMEDIA STUDIO. ALL RIGHTS RESERVED.</span>
+        <span>BUILT WITH ZERO FILTER.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="caseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">ESC ✕</button>
+      <div class="modal-hero" id="modalHero"></div>
+      <div class="modal-body">
+        <div class="modal-tags" id="modalTags"></div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-client mono-xs muted" id="modalClient"></p>
+        <div class="modal-grid">
+          <div>
+            <h4 class="mono-xs accent-lime">THE BRIEF</h4>
+            <p id="modalBrief"></p>
+          </div>
+          <div>
+            <h4 class="mono-xs accent-pink">THE EXECUTION</h4>
+            <p id="modalExec"></p>
+          </div>
+        </div>
+        <div class="modal-metrics" id="modalMetrics"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
